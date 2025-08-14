@@ -8,7 +8,7 @@
 
 ## Experiencia laboral
 - **Soporte Técnico**: Febrero 2021 - Marzo 2021
-
+- **Programador**: Abril 2021 - Agosto 2021
 
 ## Contacto
 - **Email**: ndiaz@loterianacional.gob.do    
