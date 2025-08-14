@@ -9,6 +9,7 @@
 ## Experiencia laboral
 - **Soporte Técnico**: Febrero 2021 - Marzo 2021
 - **Programador**: Abril 2021 - Agosto 2021
+- **Encargado de proyectos**: Septiembre 2021 - Actualidad
 
 ## Contacto
 - **Email**: ndiaz@loterianacional.gob.do    
