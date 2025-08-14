@@ -8,6 +8,7 @@
 
 ## Preparación Académica
 - **Ingeniería de Sistemas**: Universidad Católica Santo Domingo (UCSD)
+- **Tecnólogo en Desarrollo de Software**: Instituto Tegnologico de las Américas (ITLA)
 
 ## Contacto
 - **Email**: ndiaz@loterianacional.gob.do    
