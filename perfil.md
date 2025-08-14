@@ -6,6 +6,10 @@
 - **Bases de datos**: PostgreSQL, SQL Server, MySQL
 - **Herramientas de control de versiones**: Git, GitHub
 
+## Experiencia laboral
+- **Soporte Técnico**: Febrero 2021 - Marzo 2021
+
+
 ## Contacto
 - **Email**: ndiaz@loterianacional.gob.do    
 - **GitHub**: [github.com/AlexDDLC](https://github.com/AlexDDLC)
