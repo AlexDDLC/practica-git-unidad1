@@ -6,6 +6,9 @@
 - **Bases de datos**: PostgreSQL, SQL Server, MySQL
 - **Herramientas de control de versiones**: Git, GitHub
 
+## Preparación Académica
+- **Ingeniería de Sistemas**: Universidad Católica Santo Domingo (UCSD)
+
 ## Contacto
 - **Email**: ndiaz@loterianacional.gob.do    
 - **GitHub**: [github.com/AlexDDLC](https://github.com/AlexDDLC)
